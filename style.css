@@ -18,6 +18,11 @@ header{
     padding:20px;
 }
 
+.dark {
+    background-color: #222;
+    color: white;
+}
+
 button{
     padding:10px 15px;
     border:none;
